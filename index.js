@@ -57,7 +57,7 @@ export default [
                     asyncArrow: "always"
                 }
             ],
-            "linebreak-style": ["error", "windows"],
+            "linebreak-style": ["error", "unix"],
             "object-shorthand": ["error", "consistent"],
             "no-debugger": "warn",
             "brace-style": "off",

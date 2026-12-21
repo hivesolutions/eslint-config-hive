@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 * Line endings of the files normalized to LF
+* Linted files must use LF line endings
 
 ### Fixed
 
