@@ -13,14 +13,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-* Line endings of the files normalized to LF
-* Linted files must use LF line endings
-* Latest version of the checkout action in the CI workflows
-* Titles in the steps of the CI workflows
+*
 
 ### Fixed
 
 *
+
+## [0.7.1] - 2026-12-22
+
+### Changed
+
+* Line endings of the files normalized to LF
+* Linted files must use LF line endings
+* Latest version of the checkout action in the CI workflows
+* Titles in the steps of the CI workflows
 
 ## [0.7.0] - 2025-12-26
 
