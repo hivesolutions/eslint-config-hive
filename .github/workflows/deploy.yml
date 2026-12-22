@@ -11,12 +11,22 @@ jobs:
         node-version: [18]
     runs-on: ubuntu-latest
     container: node:${{ matrix.node-version }}
+
     steps:
-      - uses: actions/checkout@v7
-      - run: node --version
-      - run: npm install
-      - run: npm install --only=dev
-      - run: |
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Show Node.js version
+        run: node --version
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install development dependencies
+        run: npm install --only=dev
+
+      - name: Publish to npm
+        run: |
           echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > ~/.npmrc
           npm publish
         env:
