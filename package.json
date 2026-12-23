@@ -46,7 +46,7 @@
     },
     "devDependencies": {
         "eslint": "^9.17.0",
-        "npm-check-updates": "^19.2.0",
+        "npm-check-updates": "^23.1.0",
         "prettier": "^3.4.2",
         "prettier-config-hive": "^0.1.7",
         "sort-package-json": "^3.6.0"
